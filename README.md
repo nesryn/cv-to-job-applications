@@ -12,7 +12,7 @@ It works for any profession, country and language.
 4. Tailors the CV and letter for each one, without inventing anything
 5. Shows you the list and waits for your approval
 6. Sends the emails from your own mailbox and keeps a tracker
-7. Gives you one page with links, files and ready-to-paste answers for the web forms
+7. Fills in web forms through Claude in Chrome when it is connected, or gives you one page with links, files and ready-to-paste answers
 8. Can search again every weekday, and always stops for your approval
 
 ## Install
@@ -35,9 +35,12 @@ Attach your CV and write:
 
 To send emails, connect your own mailbox to Claude. Without one, you get the texts and files ready to send yourself.
 
+To have web forms filled in and files attached, install and connect Claude in Chrome.
+
 ## Limits
 
-- Some websites need you to upload the CV, sign in or accept terms yourself.
+- Some websites need you to sign in, solve a CAPTCHA or accept terms yourself. Without Claude in Chrome, you may also need to upload the CV yourself.
+- An application counts as sent only when the website or mailbox confirms it.
 - Applying for someone else needs that person's agreement first.
 - The fit score is an estimate, not a chance of getting an interview.
 

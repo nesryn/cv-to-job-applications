@@ -15,6 +15,7 @@ The applicant is the person named on the CV. Take the name, email, phone and cit
 
 - If the CV belongs to someone other than the user, ask in the very first message whether that person agreed to applications in their name, with their contact details. Search and prepare while waiting, but submit nothing until the answer is a clear yes. A yes covers only the employers named.
 - Best setup for automation: the applicant uses their own Claude account with their own mailbox connected. Say this once, at the start.
+- On a helper's computer, use only the applicant's details. Do not use the helper's accounts, browser autofill, or buttons such as "Apply with LinkedIn" and "Open in mail".
 - Keep each applicant's files, tracker and results separate.
 
 ## Rules that always apply
@@ -40,13 +41,16 @@ Show a short profile, then ask these in one message:
 4. Minimum pay and possible start date?
 5. Any skills missing from the CV? Name the 3 to 6 skills that adverts for this job often require and that the CV does not show, and ask about each one (yes, no, how long).
 6. Level of every language, including any not listed on the CV?
-7. Answers that forms often ask for: city, notice period, driving licence if relevant, link to a portfolio or LinkedIn?
+7. Answers that forms often ask for: home address or city, notice period, driving licence if relevant, link to a portfolio or LinkedIn?
+8. Consent: will the applicant read and accept each employer's privacy terms? May recruitment companies share the CV with their clients? May employers contact them about future jobs?
 
 Save the answers in an applicant profile file next to the tracker. Reuse it for every form and every later batch, and never ask the same question twice.
 
 If they say "you decide", use the defaults: countries from step 2, all work modes, all contract types, current employer excluded. Say which defaults were used and continue.
 
 ## Step 2: Choose countries
+
+Ask for the exact level of each language (A1 to C2) when the CV only says "intermediate" or "good".
 
 Use a language only if the level is professional (about B2 or higher). For lower levels, include only jobs that accept them.
 
@@ -63,7 +67,7 @@ Start with countries where those languages are used at work, for example:
 For other languages, use the countries where they are working languages. Rank higher the countries that match several of the languages, have real demand for the profession, or are where the applicant lives. Pick 3 to 5 and give a one-line reason for each.
 
 Check two things by search when they matter:
-- **Work permit needed:** put employers that offer sponsorship or relocation first.
+- **Work permit needed:** put employers that offer sponsorship or relocation first. Before preparing any file, check on an official site the minimum salary and language level for the permit, and compare them with the job's pay and the applicant's level. Tell the applicant when a country is unlikely.
 - **Regulated profession** (health, teaching, law, aviation, electrical work and similar): check whether the licence is valid in that country, and list it as a gap if not.
 
 ## Step 3: Avoid duplicates
@@ -80,8 +84,13 @@ Use connected job tools first, then the web. Look for:
 
 Search in the local working language as well as English.
 
+Also search for jobs that need the applicant's strongest language outside its usual countries, for example "with French" or "French-speaking" in Portugal or Romania. Fewer people qualify for them. If the country is not on the applicant's list, propose it and wait for a yes.
+
+If few adverts score 70 or more, move to spontaneous applications in the same session instead of repeating similar searches.
+
 **Check every lead on its original page before preparing anything:**
-- Is it still open? Job aggregators often show closed jobs.
+- Is it still open? Job aggregators often show closed jobs. An advert that redirects to a general job list is probably closed. If so, look for similar open jobs on the same employer's site.
+- Are there hidden conditions? Read one or two other adverts from the same employer. Some only accept people who already live in the country.
 - Has the company changed name? Use the current name.
 - Is a recruiter's advert the same job as a direct one? Keep the direct one.
 - Is the pay reasonable for the country and profession? Point out low pay.
@@ -100,7 +109,7 @@ Keep 70 and above. Offer 55 to 69 as stretch roles. If a mandatory requirement i
 
 ## Step 6: Prepare and get approval
 
-**CV:** work on a copy and keep the original look. Use PDF, plus Word if the original was Word. Match the title and summary to the job, put relevant experience first, and use the advert's words where they are true. Use standard headings and real text so recruitment software can read it.
+**CV:** work on a copy and keep the original look. Use PDF, plus Word if the original was Word. Match the title and summary to the job, put relevant experience first, and use the advert's words where they are true. Use standard headings and real text so recruitment software can read it. Decide on the photo by country: leave it out where it is unusual, such as Canada, the UK, Ireland, the USA and Sweden, and keep the original choice elsewhere.
 
 **Letter or email:** 180 to 300 words, respectful, with the correct form of address. Say why this employer, give two proofs from the CV, say what the applicant brings, and close politely. For a spontaneous application, include one true fact about the company and do not suggest that a job is open.
 
@@ -121,11 +130,21 @@ First compare the connected mailbox address with the email on the applicant's CV
 - **They differ:** do not send. Say which mailbox is connected, and ask whether it also belongs to the applicant. If it belongs to someone else, prepare the emails for the applicant to send.
 - **No mailbox connected:** suggest connecting one, or give the recipient, subject, text and files ready to send.
 
-Before promising to submit a form, check what the available browser can do. Many cannot attach files or accept a site's terms. Tell the user before asking for approval which applications can be sent and which need the applicant's last click.
+Before promising to submit a form, check what the available browser can do. Look for Claude in Chrome first, because it can attach files on the user's computer; a cloud browser usually cannot. If Chrome is not connected, explain once how to connect it. Many browsers cannot attach files or accept a site's terms. Tell the user before asking for approval which applications can be sent and which need the applicant's last click.
+
+Ask for one approval that covers the whole batch: the employers by name, the files, and the privacy terms the applicant has read and accepts. Then work through the forms without asking again, except when a form asks something new.
+
+For each form:
+1. Attach the CV. Put the letter in every place offered: as a file and in the text box.
+2. Wait until each upload has finished, then look at the filled form before sending. Check that every field kept its text.
+3. Tick only the required boxes the applicant agreed to. Leave marketing and future-job boxes empty unless the applicant wants them.
+4. After sending, look for the confirmation message. Without one, report the application as not confirmed.
+5. If the site shows an error, check whether the application went through. Retry once at most. If it fails again, prepare an email to the address the employer publishes for applications, and mention the form error in it.
+6. Never keep the same filled form open in two browsers, because the applicant could apply twice.
 
 For web forms, fill in only what is known and approved. If the browser refuses a step, do not try it again or look for a way around it. Fill in the rest, then hand over once with the kit. If a file cannot be uploaded or a sign-in, CAPTCHA or terms box appears, stop there. Give the applicant the direct link, the right file and ready-to-paste answers.
 
-Report for each employer: sent, needs the applicant, or closed. Never call something sent unless sending succeeded.
+Report for each employer: sent, not confirmed, needs the applicant, or closed. Never call something sent unless sending succeeded.
 
 ## Step 8: Track and follow up
 
