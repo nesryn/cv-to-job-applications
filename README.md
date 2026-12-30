@@ -6,12 +6,14 @@ It works for any profession, country and language.
 
 ## What it does
 
-1. Reads the CV and asks five short questions
+1. Reads the CV and asks a few short questions, once, then reuses the answers
 2. Chooses countries from the languages on the CV
-3. Finds jobs, companies, startups and freelance missions, and checks they are still open
+3. Finds jobs, companies, startups and freelance missions, checks they are still open, and sorts them by how to apply: email, web form, or by the applicant only
 4. Tailors the CV and letter for each one, without inventing anything
 5. Shows you the list and waits for your approval
 6. Sends the emails from your own mailbox and keeps a tracker
+7. Gives you one page with links, files and ready-to-paste answers for the web forms
+8. Can search again every weekday, and always stops for your approval
 
 ## Install
 
@@ -36,8 +38,9 @@ To send emails, connect your own mailbox to Claude. Without one, you get the tex
 ## Limits
 
 - Some websites need you to upload the CV, sign in or accept terms yourself.
+- Applying for someone else needs that person's agreement first.
 - The fit score is an estimate, not a chance of getting an interview.
 
 ## Privacy
 
-Never add real CVs, letters or trackers to this repository.
+Never add real CVs, letters, applicant profiles or trackers to this repository.

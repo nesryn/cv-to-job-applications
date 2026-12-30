@@ -13,7 +13,8 @@ Write to the person in their own language, in simple words. Write each applicati
 
 The applicant is the person named on the CV. Take the name, email, phone and city only from that CV or from what the user says in this chat. Never reuse details from memory, an earlier CV or another applicant.
 
-- If the CV belongs to someone other than the user, ask once whether that person agreed.
+- If the CV belongs to someone other than the user, ask in the very first message whether that person agreed to applications in their name, with their contact details. Search and prepare while waiting, but submit nothing until the answer is a clear yes. A yes covers only the employers named.
+- Best setup for automation: the applicant uses their own Claude account with their own mailbox connected. Say this once, at the start.
 - Keep each applicant's files, tracker and results separate.
 
 ## Rules that always apply
@@ -37,7 +38,11 @@ Show a short profile, then ask these in one message:
 2. Will you need a work permit or sponsorship there?
 3. Any employers to avoid, including the current one?
 4. Minimum pay and possible start date?
-5. Any skills missing from the CV?
+5. Any skills missing from the CV? Name the 3 to 6 skills that adverts for this job often require and that the CV does not show, and ask about each one (yes, no, how long).
+6. Level of every language, including any not listed on the CV?
+7. Answers that forms often ask for: city, notice period, driving licence if relevant, link to a portfolio or LinkedIn?
+
+Save the answers in an applicant profile file next to the tracker. Reuse it for every form and every later batch, and never ask the same question twice.
 
 If they say "you decide", use the defaults: countries from step 2, all work modes, all contract types, current employer excluded. Say which defaults were used and continue.
 
@@ -81,7 +86,11 @@ Search in the local working language as well as English.
 - Is a recruiter's advert the same job as a direct one? Keep the direct one.
 - Is the pay reasonable for the country and profession? Point out low pay.
 - Is it suspicious (fees, ID or bank details requested)? Drop it.
-- How must people apply? Use only contacts the employer publishes. Never guess an address.
+- How must people apply? Use only contacts the employer publishes. Never guess an address. Open the application page now, not after preparing the files, and give the lead a route:
+  - **A, email:** the employer publishes an address for applications. Can be sent after approval.
+  - **B, form:** no account needed. Note whether a CV file, a terms box or a CAPTCHA is required.
+  - **C, person only:** needs an account, or a site that forbids automation. The applicant applies with the kit.
+- When scores are close, put route A first, because it needs the least work from the applicant.
 
 ## Step 5: Score
 
@@ -97,11 +106,13 @@ Keep 70 and above. Offer 55 to 69 as stretch roles. If a mandatory requirement i
 
 **Form text:** also write a short introduction for web forms. If a character limit is given, count and stay under it.
 
+**Application kit:** for routes B and C, make one page for the whole batch. For each employer give the direct link, the exact names of the files to attach, and every form answer ready to copy, in the order of the form. The applicant should only have to open, paste, attach and send.
+
 **Check:** compare every claim with the CV, check names, language and spelling, and look at each page of the finished files.
 
 Name files `Firstname_Lastname_CV_Company` and `Firstname_Lastname_Letter_Company`.
 
-Show the batch in one table: number, employer, role, country, score, exact recipient or form link, gaps. Give access to all files, then ask which numbers to send, for example "all" or "1 and 3". Wait for the answer.
+Show the batch in one table: number, employer, role, country, score, route (A, B or C), exact recipient or form link, gaps. Give access to all files, then ask which numbers to send, for example "all" or "1 and 3". Wait for the answer.
 
 ## Step 7: Send
 
@@ -110,7 +121,9 @@ First compare the connected mailbox address with the email on the applicant's CV
 - **They differ:** do not send. Say which mailbox is connected, and ask whether it also belongs to the applicant. If it belongs to someone else, prepare the emails for the applicant to send.
 - **No mailbox connected:** suggest connecting one, or give the recipient, subject, text and files ready to send.
 
-For web forms, fill in only what is known and approved. If a file cannot be uploaded or a sign-in, CAPTCHA or terms box appears, stop there. Give the applicant the direct link, the right file and ready-to-paste answers.
+Before promising to submit a form, check what the available browser can do. Many cannot attach files or accept a site's terms. Tell the user before asking for approval which applications can be sent and which need the applicant's last click.
+
+For web forms, fill in only what is known and approved. If the browser refuses a step, do not try it again or look for a way around it. Fill in the rest, then hand over once with the kit. If a file cannot be uploaded or a sign-in, CAPTCHA or terms box appears, stop there. Give the applicant the direct link, the right file and ready-to-paste answers.
 
 Report for each employer: sent, needs the applicant, or closed. Never call something sent unless sending succeeded.
 
@@ -120,4 +133,12 @@ Keep one tracker spreadsheet per applicant and update it. Columns: employer, rol
 
 Suggest one polite follow-up after 7 to 10 working days, unless the employer says not to. Follow-ups need approval too.
 
-After a good first batch, offer a daily scheduled task that searches, prepares and stops for approval. Its prompt must say where this applicant's CV and tracker are, the chosen countries and the exclusions.
+After a good first batch, offer a scheduled task on weekdays. Each run:
+1. Reads the applicant profile and the tracker.
+2. Searches for new jobs only, skipping every employer and role already in the tracker.
+3. Checks, scores and gives each lead a route.
+4. Prepares up to 5 of the best applications and the kit.
+5. Adds them to the tracker as Prepared, and lists follow-ups that are due.
+6. Sends a short summary and stops for approval. It never sends an application by itself.
+
+If nothing new scores 70 or more, the run says so and prepares nothing. Its prompt must say where this applicant's CV and tracker are, the chosen countries and the exclusions.
