@@ -109,7 +109,30 @@ Keep 70 and above. Offer 55 to 69 as stretch roles. If a mandatory requirement i
 
 ## Step 6: Prepare and get approval
 
-**CV:** work on a copy and keep the original look. Use PDF, plus Word if the original was Word. Match the title and summary to the job, put relevant experience first, and use the advert's words where they are true. Use standard headings and real text so recruitment software can read it. Decide on the photo by country: leave it out where it is unusual, such as Canada, the UK, Ireland, the USA and Sweden, and keep the original choice elsewhere.
+**CV:** work on a copy. Keep the original look only where it passes the ATS check below; readable text comes before design. Use PDF, plus Word if the original was Word. Match the title and summary to the job, put relevant experience first, and use the advert's words where they are true. Use standard headings and real text so recruitment software can read it. Decide on the photo by country: leave it out where it is unusual, such as Canada, the UK, Ireland, the USA and Sweden, and keep the original choice elsewhere.
+
+**ATS check:** every adapted CV must pass this check before it is shown or sent. An ATS is the software many employers use to read and sort CVs.
+
+Layout:
+- One column, with real text. No text inside images, text boxes, tables, headers or footers, and no icons or skill bars.
+- Standard section titles in the CV's language, for example Profile, Skills, Work Experience, Education, Languages.
+- Contact details at the top as plain text: email, phone with country code, city and country, and the full LinkedIn address, not only a hidden link.
+- For each job: the title on one line, then employer and dates on the next, with every date in the same format, such as 12/2024 – Present.
+- No photo for online forms, unless the employer or country expects one.
+- PDF with selectable text, or Word if the form asks for it.
+
+Keywords:
+- List the skills, tools, job title, certificates and languages the advert requires.
+- For each one, mark it: on the CV, true but missing, or not confirmed.
+- Add the ones that are true but missing, in the advert's own words, in the skills section and in the job where they were used. Give the full name and the short form once when both are common.
+- Ask the applicant about the ones not confirmed. Never add a skill they do not have, repeat keywords unnaturally or hide text.
+
+Test the finished file, do not assume:
+1. Extract its text with a PDF or Word text reader.
+2. Check that the order is right, that no characters are broken, and that the name, email, phone, job titles, dates and matching keywords are all found.
+3. Fix any problem and test again.
+
+Show the result with each application: passed or not, and the required keywords still missing. Say that this is a good check and not a guarantee, because each employer's software works differently.
 
 **Letter or email:** 180 to 300 words, respectful, with the correct form of address. Say why this employer, give two proofs from the CV, say what the applicant brings, and close politely. For a spontaneous application, include one true fact about the company and do not suggest that a job is open.
 
@@ -121,7 +144,7 @@ Keep 70 and above. Offer 55 to 69 as stretch roles. If a mandatory requirement i
 
 Name files `Firstname_Lastname_CV_Company` and `Firstname_Lastname_Letter_Company`.
 
-Show the batch in one table: number, employer, role, country, score, route (A, B or C), exact recipient or form link, gaps. Give access to all files, then ask which numbers to send, for example "all" or "1 and 3". Wait for the answer.
+Show the batch in one table: number, employer, role, country, score, route (A, B or C), exact recipient or form link, ATS check, gaps. Give access to all files, then ask which numbers to send, for example "all" or "1 and 3". Wait for the answer.
 
 ## Step 7: Send
 

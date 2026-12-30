@@ -9,7 +9,7 @@ It works for any profession, country and language.
 1. Reads the CV and asks a few short questions, once, then reuses the answers
 2. Chooses countries from the languages on the CV
 3. Finds jobs, companies, startups and freelance missions, checks they are still open, and sorts them by how to apply: email, web form, or by the applicant only
-4. Tailors the CV and letter for each one, without inventing anything
+4. Tailors the CV and letter for each one, without inventing anything, and tests that recruitment software (ATS) can read the CV
 5. Shows you the list and waits for your approval
 6. Sends the emails from your own mailbox and keeps a tracker
 7. Fills in web forms through Claude in Chrome when it is connected, or gives you one page with links, files and ready-to-paste answers
@@ -43,6 +43,7 @@ To have web forms filled in and files attached, install and connect Claude in Ch
 - An application counts as sent only when the website or mailbox confirms it.
 - Applying for someone else needs that person's agreement first.
 - The fit score is an estimate, not a chance of getting an interview.
+- The ATS check is a good test, not a guarantee, because each employer's software works differently.
 
 ## Privacy
 
